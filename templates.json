@@ -1,0 +1,5 @@
+[
+  {"shot_id":"LBR-01","duration_s":3,"scene_goal":"Establish isolation","framing":"wide","subject_action":"Empty platform and lantern","camera_motion":"locked push","lens_or_scale":"wide","dialogue_or_audio":"Rain begins","lighting":"cool dusk plus warm lantern","continuity_checks":"red scarf on bench","status":"example"},
+  {"shot_id":"LBR-02","duration_s":4,"scene_goal":"Reveal problem","framing":"medium","subject_action":"Courier checks route card","camera_motion":"micro handheld","lens_or_scale":"normal","dialogue_or_audio":"Paper and breath","lighting":"cool dusk","continuity_checks":"left hand holds card","status":"example"},
+  {"shot_id":"LBR-03","duration_s":3,"scene_goal":"Show route lost","framing":"close-up","subject_action":"Ink runs across mark","camera_motion":"rack focus","lens_or_scale":"macro","dialogue_or_audio":"Ink drop","lighting":"lantern edge in frame","continuity_checks":"same blue ink","status":"example"}
+]
