@@ -8,6 +8,14 @@ Reusable, original storyboard templates for anime shorts and comic-to-video plan
 - [templates.json](templates.json) for scripts and tooling
 - [templates.md](templates.md) for human editing
 
+## Three complete scenes
+
+Filter the linked files by ID prefix. Read the action from its starting pose through its last verb. Cut on the listed sound cue. Keep the camera on the same side of the action line.
+
+- LBR · Lanterns Before Rain · 25 s · A ruined map becomes a direction.
+- KTE · Loose Line · 19 s · A rooftop kite pilot must let go to save a snagged kite. Match the torn tip across the release.
+- CUP · Two Cups · 20 s · A potter recognizes a visitor by the fish mark they share. Hold the silence until the second cup moves.
+
 ## Original example
 
 **Title:** Lanterns Before Rain
@@ -28,3 +36,42 @@ Keep east screen-right. The courier knows the road by heart. Hold on the last fo
 ## 中文指南
 
 《雨前灯》共 6 镜、25 秒。复制 Markdown 空表，先填每镜的叙事目的，再填动作、时长和连续性。向东始终对应画面右侧，折纸箭头与出口对齐后切到迈步。
+
+中文扩展：按 KTE 查看《松线》，按 CUP 查看《两只杯子》。下表每行是一套三镜模板，替换主体和道具即可试排。
+
+## 30 three-shot templates
+
+Start with 2 seconds for setup, 1 for the turn and 3 for the result. Copy three blank rows from [the worksheet](templates.md) and assign a shot to each beat. Preserve screen direction across cuts.
+
+| Pattern | Setup | Turn | Result |
+|---|---|---|---|
+| Arrival | hold empty gate | shoe enters low | rise to destination |
+| Departure | frame pair | hands separate | hold vacated chair |
+| Pursuit | runner exits right | match on chasing feet | reveal closing gap |
+| Near miss | paths converge overhead | brake locks | hold narrow clearance |
+| Hidden observer | track subject | shift behind curtain | reveal watching eye |
+| Delayed reveal | show reaction | trace gaze | clear foreground obstacle |
+| Scale | isolate tiny figure | pull through arch | reveal giant interior |
+| Deadline | show moving shadow | cut to unfinished task | shadow hits mark |
+| Recognition | show unique mark | match on duplicate | return to face |
+| Deception | hold confident smile | drop below table | show shaking hand |
+| Refusal | offer object | reverse on closed fist | return object untouched |
+| Forgiveness | frame divide | slide peace offering | share one frame |
+| Bad news | follow envelope | stop on torn seal | let shoulders drop |
+| Decision | show fork | cut to pivoting heel | follow chosen road |
+| Reversal | show strain | release grip | track unexpected rise |
+| Failure | establish target | follow throw | hold empty hoop |
+| Second try | repeat failed angle | isolate changed grip | land on target |
+| Transformation | capture silhouette | wipe with passing train | repeat changed outline |
+| Time jump | frame small seedling | match falling rain | return to full tree |
+| Memory | push to worn toy | match on fresh paint | pull to childhood room |
+| Wake up | blur bright window | cut on blink | resolve ceiling fan |
+| Lost object | pat empty pocket | scan floor | catch glint in drain |
+| Rescue | map distance | follow reaching arm | hold joined hands |
+| Trap | show bait | track approaching boot | snap to closing gate |
+| Distraction | establish guard | pan to falling jar | return to open door |
+| Power loss | follow flicker | hold darkness | reveal emergency glow |
+| Quiet joke | frame proud pose | tilt to untied lace | hold awkward recovery |
+| Parallel work | follow hammer down | match cut to stamp | show shared result |
+| Handoff | track parcel right | hide behind pillar | emerge in new hands |
+| Loop | center spinning coin | cut to watching crowd | return at same rotation |
