@@ -1,5 +1,80 @@
 [
-  {"shot_id":"LBR-01","duration_s":3,"scene_goal":"Establish isolation","framing":"wide","subject_action":"Empty platform and lantern","camera_motion":"locked push","lens_or_scale":"wide","dialogue_or_audio":"Rain begins","lighting":"cool dusk plus warm lantern","continuity_checks":"red scarf on bench","status":"example"},
-  {"shot_id":"LBR-02","duration_s":4,"scene_goal":"Reveal problem","framing":"medium","subject_action":"Courier checks route card","camera_motion":"micro handheld","lens_or_scale":"normal","dialogue_or_audio":"Paper and breath","lighting":"cool dusk","continuity_checks":"left hand holds card","status":"example"},
-  {"shot_id":"LBR-03","duration_s":3,"scene_goal":"Show route lost","framing":"close-up","subject_action":"Ink runs across mark","camera_motion":"rack focus","lens_or_scale":"macro","dialogue_or_audio":"Ink drop","lighting":"lantern edge in frame","continuity_checks":"same blue ink","status":"example"}
+  {
+    "shot_id": "LBR-01",
+    "duration_s": 3,
+    "scene_goal": "Establish isolation",
+    "framing": "wide",
+    "subject_action": "Empty platform and lantern",
+    "camera_motion": "slow push",
+    "lens_or_scale": "wide",
+    "dialogue_or_audio": "Rain begins",
+    "lighting": "cool dusk plus warm lantern",
+    "continuity_checks": "red scarf on bench",
+    "status": "example"
+  },
+  {
+    "shot_id": "LBR-02",
+    "duration_s": 4,
+    "scene_goal": "Reveal problem",
+    "framing": "medium",
+    "subject_action": "Courier checks route card",
+    "camera_motion": "micro handheld",
+    "lens_or_scale": "normal",
+    "dialogue_or_audio": "Paper and breath",
+    "lighting": "cool dusk",
+    "continuity_checks": "left hand holds card",
+    "status": "example"
+  },
+  {
+    "shot_id": "LBR-03",
+    "duration_s": 3,
+    "scene_goal": "Show route lost",
+    "framing": "close-up",
+    "subject_action": "Ink runs across mark",
+    "camera_motion": "rack focus",
+    "lens_or_scale": "macro",
+    "dialogue_or_audio": "Ink drop",
+    "lighting": "lantern edge in frame",
+    "continuity_checks": "same blue ink",
+    "status": "example"
+  },
+  {
+    "shot_id": "LBR-04",
+    "duration_s": 5,
+    "scene_goal": "Introduce choice",
+    "framing": "two-shot",
+    "subject_action": "Stranger asks east road",
+    "camera_motion": "lateral track",
+    "lens_or_scale": "normal",
+    "dialogue_or_audio": "Dialogue under rain",
+    "lighting": "lantern between faces",
+    "continuity_checks": "faces remain screen-left/right",
+    "status": "example"
+  },
+  {
+    "shot_id": "LBR-05",
+    "duration_s": 5,
+    "scene_goal": "Make solution",
+    "framing": "over-shoulder",
+    "subject_action": "Fold card into arrow pointing east",
+    "camera_motion": "arc around hands",
+    "lens_or_scale": "normal",
+    "dialogue_or_audio": "Paper fold",
+    "lighting": "warm bounce",
+    "continuity_checks": "red scarf visible",
+    "status": "example"
+  },
+  {
+    "shot_id": "LBR-06",
+    "duration_s": 5,
+    "scene_goal": "Resolve movement",
+    "framing": "wide",
+    "subject_action": "Courier leads stranger east to screen right",
+    "camera_motion": "pull back",
+    "lens_or_scale": "wide",
+    "dialogue_or_audio": "Footsteps",
+    "lighting": "mixed dusk and lantern",
+    "continuity_checks": "courier camera-left",
+    "status": "example"
+  }
 ]
