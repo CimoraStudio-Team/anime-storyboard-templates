@@ -39,7 +39,7 @@ Keep east screen-right. The courier knows the road by heart. Hold on the last fo
 
 中文扩展：按 KTE 查看《松线》，按 CUP 查看《两只杯子》。下表每行是一套三镜模板，替换主体和道具即可试排。
 
-## 30 three-shot templates
+## 50 three-shot templates
 
 Start with 2 seconds for setup, 1 for the turn and 3 for the result. Copy three blank rows from [the worksheet](templates.md) and assign a shot to each beat. Preserve screen direction across cuts.
 
@@ -75,3 +75,23 @@ Start with 2 seconds for setup, 1 for the turn and 3 for the result. Copy three 
 | Parallel work | follow hammer down | match cut to stamp | show shared result |
 | Handoff | track parcel right | hide behind pillar | emerge in new hands |
 | Loop | center spinning coin | cut to watching crowd | return at same rotation |
+| Standoff | place rivals at frame edges | cut to a twitching thumb | hold the empty center |
+| False alarm | track a moving shadow | whip to a raised broom | reveal a kitten |
+| Sound bridge | hold a rattling window | carry rattle over black | open on a moving train |
+| Interrupted confession | push toward parted lips | flash passing headlights | return to a closed mouth |
+| Invisible force | lock on still grass | trace a trough through blades | lift an abandoned scarf |
+| Crowd isolation | float over packed stalls | find a still face | blur passing bodies |
+| Shifting power | look down on the seated guest | rise as guest stands | look up from host height |
+| Secret route | frame a dead end | press a chipped brick | slide through the opening |
+| Countdown | show three lit fuses | cut down to one spark | hold on a wet wick |
+| Changed allegiance | show matching badges | follow a hand removing one | reframe beside rival |
+| Aftershock | center a cracked bowl | track rippling tea | hold on a spreading leak |
+| Small victory | hold an unlit bulb | tighten the final wire | catch light in tired eyes |
+| Misread farewell | frame a wave toward lens | reverse to smiling stranger | pan to friend behind |
+| Split attention | focus on a speaker | rack to an escaping bird | return to an empty chair |
+| Threshold | frame sunlit doorway | match feet crossing sill | let exposure reveal the room |
+| Mirror clue | show a tidy desk | tilt into mirror | isolate hidden drawer |
+| Disguise | follow boots into steam | match on swapped footwear | reveal discarded uniform |
+| Distance call | hold phone against dark sky | match to bright receiver | widen on morning kitchen |
+| Scale trick | fill frame with city lights | rack to giant fingers | reveal a tabletop model |
+| Unfinished task | show half-painted sign | cut on falling brush | hold a second hand finishing it |
