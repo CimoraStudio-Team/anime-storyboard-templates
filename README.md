@@ -1,5 +1,19 @@
 # Anime Storyboard Templates
 
+## Build a 24 fps timeline · 中文说明
+
+Download [boards.py](boards.py) and [templates.csv](templates.csv) into one folder. With uv installed, run this in that folder.
+
+```sh
+uv run --python 3.12 --with opentimelineio==0.18.1 boards.py templates.csv demo.otio
+```
+
+Compare with [the example timeline](example.otio). Expect 18 shots, 1,536 frames and 64 seconds. Scene boundaries fall at 25 and 44 seconds. The script reads the result back to check shot order and durations. Choose a new filename for each run.
+
+For your own UTF-8 CSV, supply unique shot_id values and positive whole seconds in duration_s. Rows play in file order. Extra columns become clip metadata. The timeline contains offline placeholders. Relink your own media by shot ID in an OTIO-compatible editor.
+
+将脚本和表格放在同一目录，安装 uv 后运行上方命令。示例共 18 镜、64 秒。只做第一场时保留表头和前六行，输出文件另取新名，应得到 600 帧。自定义表格用 UTF-8，镜头编号唯一，时长为正整数秒。时间线只含剪辑点和备注，需按编号关联自己的素材。
+
 Reusable, original storyboard templates for anime shorts and comic-to-video planning. The examples are fictional and contain no third-party characters or assets.
 
 ## Included formats
