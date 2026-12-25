@@ -1,0 +1,823 @@
+{
+    "OTIO_SCHEMA": "Timeline.1",
+    "metadata": {},
+    "name": "example",
+    "global_start_time": null,
+    "tracks": {
+        "OTIO_SCHEMA": "Stack.1",
+        "metadata": {},
+        "name": "tracks",
+        "source_range": null,
+        "effects": [],
+        "markers": [],
+        "enabled": true,
+        "color": null,
+        "children": [
+            {
+                "OTIO_SCHEMA": "Track.1",
+                "metadata": {},
+                "name": "Boards",
+                "source_range": null,
+                "effects": [],
+                "markers": [],
+                "enabled": true,
+                "color": null,
+                "children": [
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "slow push",
+                            "continuity_checks": "red scarf on bench",
+                            "dialogue_or_audio": "Rain begins",
+                            "duration_s": "3",
+                            "framing": "wide",
+                            "lens_or_scale": "wide",
+                            "lighting": "cool dusk plus warm lantern",
+                            "scene_goal": "Establish isolation",
+                            "shot_id": "LBR-01",
+                            "status": "example",
+                            "subject_action": "Empty platform and lantern"
+                        },
+                        "name": "LBR-01",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "micro handheld",
+                            "continuity_checks": "left hand holds card",
+                            "dialogue_or_audio": "Paper and breath",
+                            "duration_s": "4",
+                            "framing": "medium",
+                            "lens_or_scale": "normal",
+                            "lighting": "cool dusk",
+                            "scene_goal": "Reveal problem",
+                            "shot_id": "LBR-02",
+                            "status": "example",
+                            "subject_action": "Courier checks route card"
+                        },
+                        "name": "LBR-02",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 96.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "rack focus",
+                            "continuity_checks": "same blue ink",
+                            "dialogue_or_audio": "Ink drop",
+                            "duration_s": "3",
+                            "framing": "close-up",
+                            "lens_or_scale": "macro",
+                            "lighting": "lantern edge in frame",
+                            "scene_goal": "Show route lost",
+                            "shot_id": "LBR-03",
+                            "status": "example",
+                            "subject_action": "Ink runs across mark"
+                        },
+                        "name": "LBR-03",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "lateral track",
+                            "continuity_checks": "faces remain screen-left/right",
+                            "dialogue_or_audio": "Dialogue under rain",
+                            "duration_s": "5",
+                            "framing": "two-shot",
+                            "lens_or_scale": "normal",
+                            "lighting": "lantern between faces",
+                            "scene_goal": "Introduce choice",
+                            "shot_id": "LBR-04",
+                            "status": "example",
+                            "subject_action": "Stranger asks east road"
+                        },
+                        "name": "LBR-04",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "arc around hands",
+                            "continuity_checks": "red scarf visible",
+                            "dialogue_or_audio": "Paper fold",
+                            "duration_s": "5",
+                            "framing": "over-shoulder",
+                            "lens_or_scale": "normal",
+                            "lighting": "warm bounce",
+                            "scene_goal": "Make solution",
+                            "shot_id": "LBR-05",
+                            "status": "example",
+                            "subject_action": "Fold card into arrow pointing east"
+                        },
+                        "name": "LBR-05",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "pull back",
+                            "continuity_checks": "courier camera-left",
+                            "dialogue_or_audio": "Footsteps",
+                            "duration_s": "5",
+                            "framing": "wide",
+                            "lens_or_scale": "wide",
+                            "lighting": "mixed dusk and lantern",
+                            "scene_goal": "Resolve movement",
+                            "shot_id": "LBR-06",
+                            "status": "example",
+                            "subject_action": "Courier leads stranger east to screen right"
+                        },
+                        "name": "LBR-06",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "pan right to find the gap",
+                            "continuity_checks": "kite travels right / pilot stays left",
+                            "dialogue_or_audio": "wind cuts out",
+                            "duration_s": "4",
+                            "framing": "wide",
+                            "lens_or_scale": "wide",
+                            "lighting": "sun from left",
+                            "scene_goal": "Map the gap",
+                            "shot_id": "KTE-01",
+                            "status": "example",
+                            "subject_action": "A kite dives between roofs"
+                        },
+                        "name": "KTE-01",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 96.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "lock on impact",
+                            "continuity_checks": "kite travels right / line passes under nail",
+                            "dialogue_or_audio": "metal ping",
+                            "duration_s": "2",
+                            "framing": "insert",
+                            "lens_or_scale": "insert",
+                            "lighting": "sun from left",
+                            "scene_goal": "Catch the snag",
+                            "shot_id": "KTE-02",
+                            "status": "example",
+                            "subject_action": "String hooks a gutter nail"
+                        },
+                        "name": "KTE-02",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 48.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "tilt up to tear",
+                            "continuity_checks": "kite travels right / tear at lower tip",
+                            "dialogue_or_audio": "paper rip",
+                            "duration_s": "3",
+                            "framing": "medium",
+                            "lens_or_scale": "medium",
+                            "lighting": "sun from left",
+                            "scene_goal": "Show the cost",
+                            "shot_id": "KTE-03",
+                            "status": "example",
+                            "subject_action": "Pilot pulls and paper splits"
+                        },
+                        "name": "KTE-03",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "push to slack loop",
+                            "continuity_checks": "kite travels right / right palm up",
+                            "dialogue_or_audio": "spool rattle",
+                            "duration_s": "3",
+                            "framing": "close",
+                            "lens_or_scale": "close",
+                            "lighting": "sun from left",
+                            "scene_goal": "Reverse the tactic",
+                            "shot_id": "KTE-04",
+                            "status": "example",
+                            "subject_action": "Fist opens and spool spins"
+                        },
+                        "name": "KTE-04",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "hold until clear",
+                            "continuity_checks": "kite travels right / nail stays fixed",
+                            "dialogue_or_audio": "single tick",
+                            "duration_s": "2",
+                            "framing": "detail",
+                            "lens_or_scale": "detail",
+                            "lighting": "sun from left",
+                            "scene_goal": "Release",
+                            "shot_id": "KTE-05",
+                            "status": "example",
+                            "subject_action": "Slack loop lifts over nail"
+                        },
+                        "name": "KTE-05",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 48.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "rise with kite",
+                            "continuity_checks": "kite travels right / keep torn tip",
+                            "dialogue_or_audio": "wind swells",
+                            "duration_s": "5",
+                            "framing": "wide",
+                            "lens_or_scale": "wide",
+                            "lighting": "sun from left",
+                            "scene_goal": "Pay off the risk",
+                            "shot_id": "KTE-06",
+                            "status": "example",
+                            "subject_action": "Gust lifts torn kite over roof"
+                        },
+                        "name": "KTE-06",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "lock across counter",
+                            "continuity_checks": "potter left and guest right / chip faces lens",
+                            "dialogue_or_audio": "clay taps wood",
+                            "duration_s": "3",
+                            "framing": "two-shot",
+                            "lens_or_scale": "two-shot",
+                            "lighting": "amber window left",
+                            "scene_goal": "Establish distance",
+                            "shot_id": "CUP-01",
+                            "status": "example",
+                            "subject_action": "Guest places a chipped cup between them"
+                        },
+                        "name": "CUP-01",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "push toward stamp",
+                            "continuity_checks": "potter left and guest right / handle right",
+                            "dialogue_or_audio": "sleeve brush",
+                            "duration_s": "3",
+                            "framing": "insert",
+                            "lens_or_scale": "insert",
+                            "lighting": "amber window left",
+                            "scene_goal": "Identify the maker",
+                            "shot_id": "CUP-02",
+                            "status": "example",
+                            "subject_action": "Potter tilts base to reveal a fish stamp"
+                        },
+                        "name": "CUP-02",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "rack focus to wrist",
+                            "continuity_checks": "potter left and guest right / left wrist",
+                            "dialogue_or_audio": "cloth snaps",
+                            "duration_s": "2",
+                            "framing": "close",
+                            "lens_or_scale": "close",
+                            "lighting": "amber window left",
+                            "scene_goal": "Connect the pair",
+                            "shot_id": "CUP-03",
+                            "status": "example",
+                            "subject_action": "Guest rolls up cuff to show matching tattoo"
+                        },
+                        "name": "CUP-03",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 48.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "hold through eye contact",
+                            "continuity_checks": "potter left and guest right / chip forward",
+                            "dialogue_or_audio": "breath catches",
+                            "duration_s": "4",
+                            "framing": "medium",
+                            "lens_or_scale": "medium",
+                            "lighting": "amber window left",
+                            "scene_goal": "Let recognition land",
+                            "shot_id": "CUP-04",
+                            "status": "example",
+                            "subject_action": "Potter lowers cup and looks right"
+                        },
+                        "name": "CUP-04",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 96.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "track right to pair",
+                            "continuity_checks": "potter left and guest right / new cup on left",
+                            "dialogue_or_audio": "ceramic scrape",
+                            "duration_s": "3",
+                            "framing": "over shoulder",
+                            "lens_or_scale": "over shoulder",
+                            "lighting": "amber window left",
+                            "scene_goal": "Offer a truce",
+                            "shot_id": "CUP-05",
+                            "status": "example",
+                            "subject_action": "Potter slides a second cup beside first"
+                        },
+                        "name": "CUP-05",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 72.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    },
+                    {
+                        "OTIO_SCHEMA": "Clip.2",
+                        "metadata": {
+                            "camera_motion": "pull back to include stool",
+                            "continuity_checks": "potter left and guest right / leave chip visible",
+                            "dialogue_or_audio": "pour stops",
+                            "duration_s": "5",
+                            "framing": "two-shot",
+                            "lens_or_scale": "two-shot",
+                            "lighting": "amber window left",
+                            "scene_goal": "Accept",
+                            "shot_id": "CUP-06",
+                            "status": "example",
+                            "subject_action": "Guest pours into both and sits"
+                        },
+                        "name": "CUP-06",
+                        "source_range": {
+                            "OTIO_SCHEMA": "TimeRange.1",
+                            "duration": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 120.0
+                            },
+                            "start_time": {
+                                "OTIO_SCHEMA": "RationalTime.1",
+                                "rate": 24.0,
+                                "value": 0.0
+                            }
+                        },
+                        "effects": [],
+                        "markers": [],
+                        "enabled": true,
+                        "color": null,
+                        "media_references": {
+                            "DEFAULT_MEDIA": {
+                                "OTIO_SCHEMA": "MissingReference.1",
+                                "metadata": {},
+                                "name": "",
+                                "available_range": null,
+                                "available_image_bounds": null
+                            }
+                        },
+                        "active_media_reference_key": "DEFAULT_MEDIA"
+                    }
+                ],
+                "kind": "Video"
+            }
+        ]
+    }
+}
