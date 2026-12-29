@@ -1,5 +1,7 @@
 # Anime Storyboard Templates
 
+[Check blocking before approving a shot](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md) · [Plan a storyboard](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=anime-storyboard-templates) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
+
 ## Build a 24 fps timeline · 中文说明
 
 Download [boards.py](boards.py) and [templates.csv](templates.csv) into one folder. With uv installed, run this in that folder.
