@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comic Panel Maker · CimoraStudio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#222137;background:#f4f2ed;font:16px/1.5 system-ui}
+header,main{max-width:1060px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:20px;gap:26px}
+header{border-bottom:2px solid}b{letter-spacing:2px}h1{font:900 44px/.98 system-ui;letter-spacing:-2px;margin:12px 0 20px}
+section{width:330px}article{flex:1;text-align:center;min-width:0;background:radial-gradient(#cdc9c1 1px,transparent 1px) 0 0/10px 10px;padding:24px}
+canvas{display:block;width:min(100%,54vh);margin:auto;box-shadow:4px 6px 0 #242338;border:2px solid;touch-action:none;cursor:move}
+button,select{background:white;border:2px solid #222137;border-radius:7px;color:inherit;padding:10px;font:600 15px system-ui;cursor:pointer}
+button:hover{box-shadow:2px 3px #222137}button:disabled{opacity:.55;cursor:default}
+#add,#save,select,input{width:100%}#add{background:#ffe164}#save{background:#4938bd;color:white;margin:18px 0}
+label{display:block;margin-top:15px;font-weight:600}input{accent-color:#4938bd}small{display:block;margin:10px 0;color:#504f62}
+a{color:#4938bd}#strip{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}#strip button{padding:0;overflow:hidden;height:50px}
+img{width:43px;height:46px;object-fit:cover}button[aria-pressed=true]{outline:3px solid #6950ff}
+@media(max-width:720px){main{flex-direction:column;gap:10px}article,section{width:100%}h1{font-size:32px}article{padding:10px}}
+</style>
+<header><b>◩ CIMORA STUDIO</b><button id="language">中文</button></header>
+<main><section>
+<h1 data-cn="漫画分格工具">Comic Panel Maker</h1>
+<button id="add" data-cn="＋ 添加图片（最多 6 张）">＋ Add images · up to 6</button>
+<input type="file" id="files" accept="image/png,image/jpeg,image/webp" multiple hidden>
+<small data-cn="图片仅在浏览器处理。刷新会清空。">Images stay in your browser. Refresh clears the page.</small>
+<div id="strip"></div>
+<div id="edit" hidden><button id="prev" aria-label="Move earlier">←</button> <button id="next" aria-label="Move later">→</button> <button id="remove" data-cn="移除选中">Remove selected</button></div>
+<label><span data-cn="版式">Layout</span><select id="layout">
+<option data-cn="首格通栏">Lead panel</option><option data-cn="双列">Two columns</option><option data-cn="竖排">Vertical strip</option></select></label>
+<label><span data-cn="间距">Gutter</span><input id="gap" type="range" min="0" max="60" value="22"></label>
+<label><span data-cn="选中图片缩放">Panel zoom</span><input id="zoom" type="range" min="100" max="300" value="100"></label>
+<button id="save" disabled data-cn="下载 PNG ↓">Download PNG ↓</button>
+<small id="notice" role="status"></small>
+<a target="_blank" rel="noopener" href="https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=panel_maker" data-cn="用 CimoraStudio 创作新画面 ↗">Draw new panels in CimoraStudio ↗</a>
+</section><article><canvas id="page" width="1600" height="2000"></canvas>
+<small data-cn="1600 × 2000 · 拖动画面调整裁切">1600 × 2000 · Drag a panel to reframe</small></article></main>
+<script>
+const get=id=>document.getElementById(id), page=get('page'), pen=page.getContext('2d'), panels=[]
+let selected=0, boxes=[], drag=null, busy=false
+get('language').onclick=()=>{
+  const chinese=document.documentElement.lang==='en'
+  document.documentElement.lang=chinese?'zh-CN':'en'
+  get('language').textContent=chinese?'EN':'中文'
+  document.querySelectorAll('[data-cn]').forEach(node=>{
+    node.dataset.en??=node.textContent
+    node.textContent=chinese?node.dataset.cn:node.dataset.en
+  })
+}
+function draw(){
+  const count=panels.length||3, gap=+get('gap').value, mode=get('layout').selectedIndex
+  const lead=mode===0?1:0, columns=mode===2?1:2
+  const rows=lead+Math.ceil((count-lead)/columns), height=(2000-(rows+1)*gap)/rows
+  pen.fillStyle='white'
+  pen.fillRect(0,0,1600,2000)
+  boxes=[]
+  for(let index=0;index<count;index++){
+    const offset=index-lead,row=index<lead?0:lead+Math.floor(offset/columns)
+    const slots=index<lead?1:Math.min(columns,count-lead-(row-lead)*columns)
+    const width=(1600-(slots+1)*gap)/slots
+    const left=gap+(index<lead?0:offset%columns)*(width+gap),top=gap+row*(height+gap)
+    const item=panels[index],box={left,top,width,height}
+    boxes.push(box)
+    pen.save()
+    pen.beginPath()
+    pen.rect(left,top,width,height)
+    pen.clip()
+    if(item){
+      const image=item.image,scale=Math.max(width/image.width,height/image.height)*item.zoom
+      box.dx=image.width*scale-width
+      box.dy=image.height*scale-height
+      pen.drawImage(image,left-item.x*box.dx,top-item.y*box.dy,width+box.dx,height+box.dy)
+    }else{
+      pen.fillStyle=['#c7bcff','#ffe284','#ffb29a'][index]
+      pen.fillRect(left,top,width,height)
+      pen.fillStyle='#242338'
+      pen.font='italic 900 140px system-ui'
+      pen.fillText('0'+(index+1),left+50,top+165)
+    }
+    pen.lineWidth=10
+    pen.strokeRect(left,top,width,height)
+    pen.restore()
+  }
+}
+function refresh(){
+  get('strip').replaceChildren(...panels.map((item,index)=>{
+    const button=document.createElement('button')
+    button.append(item.image.cloneNode())
+    button.setAttribute('aria-pressed',index===selected)
+    button.onclick=()=>{selected=index;refresh()}
+    return button
+  }))
+  get('edit').hidden=!panels.length
+  get('save').disabled=get('zoom').disabled=!panels.length
+  get('add').disabled=busy||panels.length===6
+  get('zoom').value=(panels[selected]?.zoom||1)*100
+  draw()
+}
+get('add').onclick=()=>get('files').click()
+get('files').onchange=async event=>{
+  busy=true
+  refresh()
+  const files=Array.from(event.target.files)
+  let skipped=0
+  for(const file of files){
+    if(panels.length>=6||!['image/png','image/jpeg','image/webp'].includes(file.type)){skipped++;continue}
+    const image=new Image()
+    image.src=URL.createObjectURL(file)
+    image.alt=file.name
+    try{
+      await image.decode()
+      panels.push({image,x:.5,y:.5,zoom:1})
+      selected=panels.length-1
+    }catch{URL.revokeObjectURL(image.src);skipped++}
+  }
+  event.target.value=''
+  busy=false
+  get('notice').textContent=skipped?'Skipped / 已跳过 '+skipped:''
+  refresh()
+}
+function move(step){
+  const target=selected+step
+  if(!panels[target])return
+  panels.splice(target,0,panels.splice(selected,1)[0])
+  selected=target
+  refresh()
+}
+get('prev').onclick=()=>move(-1)
+get('next').onclick=()=>move(1)
+get('remove').onclick=()=>{
+  URL.revokeObjectURL(panels.splice(selected,1)[0].image.src)
+  selected=Math.max(0,selected-1)
+  refresh()
+}
+get('gap').oninput=get('layout').onchange=draw
+get('zoom').oninput=event=>{panels[selected].zoom=event.target.value/100;draw()}
+page.onpointerdown=event=>{
+  const ratio=1600/page.clientWidth,left=event.offsetX*ratio,top=event.offsetY*ratio
+  const index=boxes.findIndex(box=>left>=box.left&&left<box.left+box.width&&top>=box.top&&top<box.top+box.height)
+  if(!panels[index])return
+  selected=index
+  refresh()
+  page.setPointerCapture(event.pointerId)
+  drag={left:event.clientX,top:event.clientY,ratio,item:panels[index],...panels[index],...boxes[index]}
+}
+page.onpointermove=event=>{
+  if(!drag)return
+  const clamp=value=>Math.min(1,Math.max(0,value))
+  if(drag.dx>0)drag.item.x=clamp(drag.x-(event.clientX-drag.left)*drag.ratio/drag.dx)
+  if(drag.dy>0)drag.item.y=clamp(drag.y-(event.clientY-drag.top)*drag.ratio/drag.dy)
+  draw()
+}
+page.onlostpointercapture=()=>{drag=null}
+get('save').onclick=()=>page.toBlob(blob=>{
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(blob)
+  link.download='comic-page.png'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+})
+refresh()
+</script></html>

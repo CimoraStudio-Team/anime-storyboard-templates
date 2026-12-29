@@ -1,5 +1,9 @@
 # Anime Storyboard Templates
 
+[Open Comic Panel Maker](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [离线版 / Offline HTML](index.html)
+
+Add up to six PNG, JPEG or WebP images. Choose a layout, drag to crop, then export a 1600 × 2000 PNG. Images stay in your browser. 中文界面请点击右上角「中文」。
+
 [Check blocking before approving a shot](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md) · [Plan a storyboard](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=anime-storyboard-templates) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
 
 ## Build a 24 fps timeline · 中文说明
