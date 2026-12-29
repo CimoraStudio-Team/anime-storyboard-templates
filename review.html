@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Character Check · CimoraStudio</title>
+<style>
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:20px;background:#f4f2ed;color:#222137;font:16px/1.5 system-ui}
+nav,footer,label{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+nav{border-bottom:2px solid;padding-bottom:14px}a{color:#4938bd}h1{letter-spacing:-1px}
+main{display:grid;grid-template-columns:1fr 1fr 310px;gap:16px}
+section,fieldset{min-width:0;background:white;border:2px solid;border-radius:12px;padding:14px;margin:0}
+section{background:#e5dfff}section+section{background:#fff0b9}
+img{width:100%;height:43vh;object-fit:contain;background:white;display:block;margin-top:12px}
+input,button,select{font:inherit;max-width:100%;padding:6px;border:1px solid;border-radius:6px;background:white;color:inherit}
+button,select{cursor:pointer}input{width:100%}label{margin-bottom:9px}select{min-width:86px}
+output{font-size:28px;font-weight:bold;color:#4938bd}#save{background:#4938bd;color:white;width:100%;padding:10px}button:disabled{opacity:.45}
+footer{margin-top:18px}small{display:block;margin:8px 0}
+@media(max-width:850px){main{grid-template-columns:1fr 1fr;gap:8px}fieldset{grid-column:1/-1}img{height:26vh}section{padding:6px}body{padding:12px}}
+</style>
+<nav><b>◩ CIMORA STUDIO</b><a href="./" data-cn="漫画分格">Comic Panel Maker</a><button id="lang">中文</button></nav>
+<h1 data-cn="角色一致性对照">Character Check</h1>
+<p data-cn="手动比对两张图。0 不符 · 1 部分保留 · 2 一致 · NA 遮挡。遮挡时总分留空。">Compare by eye. 0 mismatch · 1 partial · 2 match · NA hidden. Hidden traits leave the total blank.</p>
+<main>
+<section><label for="ref" data-cn="01 参考图">01 Reference</label><input id="ref" type="file" accept="image/png,image/jpeg,image/webp"><img hidden alt="Reference" style="visibility:hidden"></section>
+<section><label for="shot" data-cn="02 场景图">02 Scene</label><input id="shot" type="file" accept="image/png,image/jpeg,image/webp"><img hidden alt="Scene" style="visibility:hidden"></section>
+<fieldset disabled><div id="scores"></div>
+<label><span data-cn="身份总分">Identity</span><output>—</output></label>
+<label><span data-cn="动作单独评估">Pose (separate)</span><select id="pose"><option value="">—</option><option value="yes" data-cn="符合">Match</option><option value="no" data-cn="不符">Miss</option></select></label>
+<button id="save" disabled data-cn="导出本次 CSV">Export review CSV</button></fieldset>
+</main>
+<small id="status" role="status"></small>
+<small data-cn="图片留在本机。换图会清空评分，请先导出。">Images stay on device. Export before replacing either image to keep your scores.</small>
+<footer><a href="https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md" data-cn="查看 60 场分析">60-scene study</a><a href="https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=character_check" data-cn="创作新角色 ↗">Create a character ↗</a></footer>
+<script>
+const find=selector=>document.querySelector(selector)
+const fields=['Face','Hair','Palette','Accessory','Body','Costume']
+const labels=['脸型','发型','配色','配饰','体型','服装']
+const picks=fields.map((name,index)=>{
+  const label=document.createElement('label')
+  const title=document.createElement('span')
+  title.textContent=name
+  title.dataset.cn=labels[index]
+  const select=document.createElement('select')
+  for(const value of ['','0','1','2','NA'])select.add(new Option(value||'—',value))
+  label.append(title,select)
+  find('#scores').append(label)
+  select.onchange=calculate
+  return select
+})
+function calculate(){
+  const values=picks.map(select=>select.value)
+  const complete=values.every(Boolean)
+  const total=complete&&!values.includes('NA')?values.reduce((sum,value)=>sum+Number(value),0):''
+  find('output').textContent=total===''?'—':total+' / 12'
+  find('#save').disabled=!complete
+  return total
+}
+const inputs=Array.from(document.querySelectorAll('input'))
+for(const input of inputs)input.onchange=async()=>{
+  const preview=input.nextElementSibling
+  if(preview.src)URL.revokeObjectURL(preview.src)
+  preview.style.visibility='hidden'
+  find('fieldset').disabled=true
+  picks.forEach(select=>select.value='')
+  find('#pose').value=''
+  find('#status').textContent=''
+  calculate()
+  if(!input.files.length)return
+  const url=URL.createObjectURL(input.files[0])
+  preview.src=url
+  try{
+    await preview.decode()
+    if(preview.src!==url)return
+    preview.hidden=false
+    preview.style.visibility='visible'
+    find('fieldset').disabled=!inputs.every(field=>field.nextElementSibling.style.visibility==='visible')
+  }catch{
+    if(preview.src===url)find('#status').textContent='Cannot read image / 图片无法读取'
+  }
+}
+find('#save').onclick=()=>{
+  const names=inputs.map(input=>'"'+input.files[0].name.replace(/^[\s=+@-]/,"'$&").replaceAll('"','""')+'"')
+  const row=[...names,...picks.map(select=>select.value),calculate(),find('#pose').value]
+  const csv='\uFEFFreference,scene,face,hair,palette,accessory,body,costume,total_12,pose\r\n'+row.join(',')+'\r\n'
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}))
+  link.download='character-review.csv'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+find('#lang').onclick=()=>{
+  const chinese=document.documentElement.lang==='en'
+  document.documentElement.lang=chinese?'zh-CN':'en'
+  find('#lang').textContent=chinese?'EN':'中文'
+  document.querySelectorAll('[data-cn]').forEach(node=>{
+    node.dataset.en??=node.textContent
+    node.textContent=chinese?node.dataset.cn:node.dataset.en
+  })
+}
+</script></html>

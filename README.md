@@ -1,5 +1,7 @@
 # Anime Storyboard Templates
 
+[Character Check / 角色对照](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html) — Compare two images manually, score six traits, record pose separately and export a CSV.
+
 [Open Comic Panel Maker](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [离线版 / Offline HTML](index.html)
 
 Add up to six PNG, JPEG or WebP images. Choose a layout, drag to crop, then export a 1600 × 2000 PNG. Images stay in your browser. 中文界面请点击右上角「中文」。
