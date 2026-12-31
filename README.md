@@ -8,7 +8,7 @@ Open [patterns.csv](patterns.csv) and choose Arrival. Hold an empty gate for two
 
 For a longer exercise, open [the timing guide](LBR-timing.md). The first six rows of templates.csv form a 25-second scene. Check that the courier keeps the card in the same hand and exits screen right.
 
-[Download the offline kit](https://github.com/CimoraStudio-Team/anime-storyboard-templates/releases/latest). Extract the ZIP first. Open index.html for layout or review.html for scoring. Keep your original images when you close the tab.
+[Download the offline kit](https://github.com/CimoraStudio-Team/anime-storyboard-templates/archive/refs/heads/main.zip). Extract the ZIP first. Open index.html for layout or review.html for scoring. Keep your original images when you close the tab.
 
 中文 · 50 套三镜结构见 patterns.csv。templates.csv 另含 18 个完整示例镜头。解压后可离线使用两个 HTML 工具。
 
