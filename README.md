@@ -1,5 +1,17 @@
 # Anime Storyboard Templates
 
+![Scene 08 character studies](cover.jpg)
+
+## Try a six-second sequence
+
+Open [patterns.csv](patterns.csv) and choose Arrival. Hold an empty gate for two seconds, cut to a shoe for one second, then tilt up to reveal the destination for three. At 24 fps the cuts land at frames 48 and 72. End at 144, exclusive.
+
+For a longer exercise, open [the timing guide](LBR-timing.md). The first six rows of templates.csv form a 25-second scene. Check that the courier keeps the card in the same hand and exits screen right.
+
+[Download the offline kit](https://github.com/CimoraStudio-Team/anime-storyboard-templates/releases/latest). Extract the ZIP first. Open index.html for layout or review.html for scoring. Keep your original images when you close the tab.
+
+中文 · 50 套三镜结构见 patterns.csv。templates.csv 另含 18 个完整示例镜头。解压后可离线使用两个 HTML 工具。
+
 [Character Check / 角色对照](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html) — Compare two images manually, score six traits, record pose separately and export a CSV.
 
 [Open Comic Panel Maker](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [离线版 / Offline HTML](index.html)
@@ -117,3 +129,5 @@ Start with 2 seconds for setup, 1 for the turn and 3 for the result. Copy three 
 | Distance call | hold phone against dark sky | match to bright receiver | widen on morning kitchen |
 | Scale trick | fill frame with city lights | rack to giant fingers | reveal a tabletop model |
 | Unfinished task | show half-painted sign | cut on falling brush | hold a second hand finishing it |
+
+[Contribute](CONTRIBUTING.md) · [Terms](LICENSE.md) · [Changes](CHANGELOG.md)
